@@ -133,7 +133,7 @@ npm run dev
 ## 🛠️ Tech Stack
 
 * **Backend**: Python 3.9+, Flask
-* **AI/ML**: LangChain, OpenAI GPT, Pinecone Vector DB
+* **AI/ML**: LangChain, Ollama API, Pinecone Vector DB
 * **Frontend**: React
 * **Deployment**: Docker, AWS ECR, AWS ECS
 * **CI/CD**: GitHub Actions
