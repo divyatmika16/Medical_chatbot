@@ -38,7 +38,7 @@ Medical-Assistant-Chatbot-LLM-LangChain-Flask-RAG-AWS-CI-CD-Pinecone-GenAI/
 
 ```bash
 # Clone the repository
-git clone https://github.com/vipunsanjana/Medical-Assistant-Chatbot-LLM-LangChain-Flask-RAG-AWS-CI-CD-Pinecone-GenAI.git
+git clone https://github.com/divyatmika16/Medical_chatbot.git
 cd Medical-Assistant-Chatbot-LLM-LangChain-Flask-RAG-AWS-CI-CD-Pinecone-GenAI
 
 # Backend dependencies (LLM)
@@ -46,10 +46,7 @@ cd llm
 pip install -r requirements.txt
 
 # Set environment variables
-export OPENAI_API_KEY="your_openai_api_key"
 export PINECONE_API_KEY="your_pinecone_api_key"
-export AWS_ACCESS_KEY_ID="your_aws_access_key"
-export AWS_SECRET_ACCESS_KEY="your_aws_secret_key"
 
 # Run Flask application
 python app.py
@@ -77,19 +74,7 @@ This project automates CI/CD using **GitHub Actions**, **AWS ECR**, and **ECS**.
 4. Deploy updated containers to **AWS ECS**
 5. Automatic health checks and rollback if needed
 
-### GitHub Secrets Required
 
-* `AWS_ACCESS_KEY_ID`
-* `AWS_SECRET_ACCESS_KEY`
-* `AWS_DEFAULT_REGION`
-* `ECR_LLM_REPO`
-* `ECR_REACT_REPO`
-* `ECS_CLUSTER`
-* `ECS_LLM_SERVICE`
-* `ECS_REACT_SERVICE`
-* `OPENAI_API_KEY`
-* `PINECONE_API_KEY`
-* `VITE_API_URL`
 
 ---
 
@@ -137,7 +122,7 @@ npm run dev
 * **Frontend**: React
 * **Deployment**: Docker, AWS ECR, AWS ECS
 * **CI/CD**: GitHub Actions
-* **Monitoring**: AWS CloudWatch
+
 
 ---
 
